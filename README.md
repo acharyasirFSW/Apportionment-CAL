@@ -21,7 +21,7 @@ This project is pre-configured for static hosting with relative asset paths (`ba
 ## Local Development
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run dev
 ```
 

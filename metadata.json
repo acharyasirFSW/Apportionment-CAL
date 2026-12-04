@@ -1,0 +1,6 @@
+{
+  "name": "Apportionment Lab",
+  "description": "Interactive apportionment calculator and divisor explorer for Hamilton, Jefferson, Adams, and Webster methods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
